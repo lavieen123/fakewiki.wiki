@@ -6,7 +6,7 @@
     <title> Kharyl - Fake Wikipedia</title>
     <link rel="stylesheet" href="style.css">
     <style>
-        body { font-family: Arial, sans-serif; background-color: #f8f9fa; margin: 0; padding: 20px; }
+        body { font-family: Times New Roman, sans-serif; background-color: #f8f9fa; margin: 0; padding: 20px; }
         .container { max-width: 900px; margin: auto; background: white; padding: 20px; border-radius: 8px; }
         h1 { font-size: 28px; color: #000080; }
         .infobox { float: right; width: 300px; background: #f3f3f3; padding: 10px; border-radius: 8px; border: 1px solid #ccc; }
@@ -18,53 +18,64 @@
 </head>
 <body>
     <div class="container">
-        <h1>[Partner's Name]</h1>
+        <h1>Kharyl</h1>
         <div class="infobox">
-            <img src="images/partner.jpg" alt="Partner's Image">
+            <img src="ECE1EDA0-625A-436F-AA21-5F0BD416A5DA.JPG" alt="Partner's Image">
             <table>
                 <tr><th colspan="2">Personal Details</th></tr>
-                <tr><td><b>Born</b></td><td>[Birthday]</td></tr>
-                <tr><td><b>Nationality</b></td><td>100% Adorable</td></tr>
-                <tr><td><b>Occupation</b></td><td>Best Partner Ever</td></tr>
-                <tr><td><b>Years Active</b></td><td>Since [Anniversary Date]</td></tr>
-                <tr><td><b>Known for</b></td><td>Being the cutest, giving the best hugs</td></tr>
+                <tr><td><b>Born</b></td><td> February 26, 2003 </td></tr>
+                <tr><td><b>Nationality</b></td><td>100% pogi !</td></tr>
+                <tr><td><b>Occupation</b></td><td>GF q</td></tr>
+                <tr><td><b>Months Together</b></td><td>3 months and counting !</td></tr>
+                <tr><td><b>Known for</b></td><td>making me the happiest person ever</td></tr>
             </table>
         </div>
         
         <h2>Early Life & Background</h2>
-        <p>[Partner's Name] was born on a legendary day, increasing worldwide cuteness levels. From an early age, they excelled in [cute habit] and were known for their incredible ability to [adorable skill].</p>
-        
-        <h2>Awards & Achievements</h2>
+        <p> Boring ang buhay niya kasi wala pa aq kaya wala ako malalagay hehehe.</p>
+        <p> char HAHAHAHAH</p>
+       
+ <h2>Awards & Achievements</h2>
         <ul>
-            <li>🏆 Best Hugger Award</li>
-            <li>🍕 Snack Master Champion</li>
-            <li>💖 Most Adorable Human Ever</li>
+            <li>🏆 Best GF Ever</li>
+            <li>🍕 Subok ang patience Champion</li>
+            <li>💖 Best Singer: MRLD Who?</li>
         </ul>
         
-        <h2>Relationship Timeline</h2>
-        <p>Historians mark the day [Partner's Name] and [Your Name] met as a turning point in history. Key milestones include:</p>
+        <h2>🔮 Love Horoscope & Astrological Analysis</h2>
+        <p>📌 Star Signs: Aquarius and Virgo </p>
+        <p>📌 Zodiac Match with Vaugn: 🌟 <i>A Cosmic-Level Connection! 🌟</i></p>
+        <p📌 Fortune Tellers Predict:</p>
         <ul>
-            <li><b>First Date:</b> Cuteness overload!</li>
-            <li><b>First 'I Love You':</b> Scientists confirm it increased love energy worldwide.</li>
-            <li><b>Inside Jokes Created:</b> Too many to count!</li>
+            <li><b>Future together </b> Meant to be !</li>
+            <li><i>SUMAKSES KA !!</li>
+
         </ul>
         
         <h2>Love Compatibility Analysis</h2>
+<img src="ECE1EDA0-625A-436F-AA21-5F0BD416A5DA.JPG" alt="Partner's Image">
         <table>
             <tr><th>Category</th><th>Score</th></tr>
             <tr><td>Cuteness Sync</td><td>💯%</td></tr>
             <tr><td>Hug Chemistry</td><td>Infinity</td></tr>
             <tr><td>Snack Sharing</td><td>90% (except when stealing bites!)</td></tr>
         </table>
-        
+
+        <h2>Verified Love Science™ Study 🔬</h2>
+        <p>📌 Recent peer-reviewed studies confirm that:</p>  
+            <li>The sound of your voice has been found to cure bad days instantly.</li>
+            <li>Playing together lessens her gf's stress <i> kahit na natatalo hehehe</i></li> 
+            <li>Misunderstandings lead to tampo and crying so <b>no no away na</b></li>
+
+        <p><b>Conclusion:</b> Scientists agree: Kharyl is the best thing to ever happen to Vaugn! 💖</p>
+
         <h2>Movie & Book Adaptations</h2>
         <p>A movie based on [Partner's Name]'s life titled <b>"The Cutest Love Story Ever"</b> is currently in production.</p>
         
-        <h2>Fan Theories & Speculations</h2>
-        <p>Rumors suggest [Partner's Name] might actually be an angel sent to make the world a better place. Confirmed? Maybe. True? Absolutely!</p>
+
         
         <div class="footer">
-            <p>Last edited by: [Your Name] | This page is 100% factually accurate and cannot be disputed.</p>
+            <p><i>Last edited by: Vaugn Barde | This page is 100% factually accurate and cannot be disputed.</i></p>
         </div>
     </div>
 </body>
