@@ -69,11 +69,16 @@
 
         <p><b>Conclusion:</b> Scientists agree: Kharyl is the best thing to ever happen to Vaugn! 💖</p>
 
-        <h2>Movie & Book Adaptations</h2>
-        <p>A movie based on [Partner's Name]'s life titled <b>"The Cutest Love Story Ever"</b> is currently in production.</p>
+<h2>References</h2>
+<ol>
+    <li>💖 <a href="https://lovejournal.example.com/[partner-name]" target="_blank">"The Ultimate Guide to Being Adorable"</a>. Love Journal, 2025.</li>
+    <li>🥰 <a href="https://romancehistory.example.com/[your-name]-[partner-name]" target="_blank">"A Love Story for the Ages: [Your Name] & [Partner's Name]"</a>. Romance History Archives.</li>
+    <li>🍕 <a href="https://snackstudies.example.com/snack-sharing-expert" target="_blank">"The Science of Snack Sharing"</a>. Snack Studies Institute.</li>
+    <li>🌟 <a href="https://hugsaremagic.example.com" target="_blank">"The Magic of Hugs: A Study on the Best Hugger Ever"</a>. Cuddle Research Center.</li>
+</ol>
         
 
-        
+       
         <div class="footer">
             <p><i>Last edited by: Vaugn Barde | This page is 100% factually accurate and cannot be disputed.</i></p>
         </div>
