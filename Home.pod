@@ -20,7 +20,7 @@
     <div class="container">
         <h1>Kharyl</h1>
         <div class="infobox">
-            <img src="ECE1EDA0-625A-436F-AA21-5F0BD416A5DA.JPG" alt="Partner's Image">
+            <img src="https://github.com/lavieen123/fakewiki/blob/main/images/ECE1EDA0-625A-436F-AA21-5F0BD416A5DA.JPG" width="300">
             <table>
                 <tr><th colspan="2">Personal Details</th></tr>
                 <tr><td><b>Born</b></td><td> February 26, 2003 </td></tr>
