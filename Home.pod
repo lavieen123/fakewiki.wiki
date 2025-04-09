@@ -40,6 +40,7 @@
             <li>🏆 Best GF Ever</li>
             <li>🍕 Subok ang patience Champion</li>
             <li>💖 Best Singer: MRLD Who?</li>
+            <li>💖 Taga Buhat sa CODM -- MVP </li>
         </ul>
         
         <h2>🔮 Love Horoscope & Astrological Analysis</h2>
@@ -77,7 +78,8 @@
     <li>🌟 <a href="https://hugsaremagic.example.com" target="_blank">"The Magic of Hugs: A Study on the Best Hugger Ever"</a>. Cuddle Research Center.</li>
 </ol>
         
-
+        <h2>Message</h2>
+        <p> Happy nth month my love !</p>
        
         <div class="footer">
             <p><i>Last edited by: Vaugn Barde | This page is 100% factually accurate and cannot be disputed.</i></p>
